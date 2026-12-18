@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.11
+cvxpy>=1.4
+osqp>=0.6
+matplotlib>=3.8
+pytest>=8.0
